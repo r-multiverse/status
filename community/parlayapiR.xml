@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>parlayapiR</title>
+  <atom:link href="https://r-multiverse.org/status/community/parlayapiR.xml" rel="self" type="application/rss+xml"/>
+  <link>https://r-multiverse.org/status/community/parlayapiR.html</link>
+  <description>parlayapiR</description>
+  <item>
+    <title>parlayapiR: issues found</title>
+    <guid isPermaLink="false">2d0df79a444e7b148c9f5f08e992bc6a8397c886</guid>
+    <link>https://r-multiverse.org/status/community/parlayapiR.html</link>
+    <description>Visit https://r-multiverse.org/status/community/parlayapiR.html to learn about the problems.</description>
+  </item>
+</channel>
+</rss>
