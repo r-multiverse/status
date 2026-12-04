@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>retrogroup</title>
+  <atom:link href="https://r-multiverse.org/status/community/retrogroup.xml" rel="self" type="application/rss+xml"/>
+  <link>https://r-multiverse.org/status/community/retrogroup.html</link>
+  <description>retrogroup</description>
+  <item>
+    <title>retrogroup: success</title>
+    <guid isPermaLink="false">a8293bc69ec7cd0aad7d56e4ffd463bab9c2e9bc</guid>
+    <link>https://r-multiverse.org/status/community/retrogroup.html</link>
+    <description>Visit https://r-multiverse.org/status/community/retrogroup.html to learn about the problems.</description>
+  </item>
+</channel>
+</rss>
