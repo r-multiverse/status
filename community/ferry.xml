@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>ferry</title>
+  <atom:link href="https://r-multiverse.org/status/community/ferry.xml" rel="self" type="application/rss+xml"/>
+  <link>https://r-multiverse.org/status/community/ferry.html</link>
+  <description>ferry</description>
+  <item>
+    <title>ferry: success</title>
+    <guid isPermaLink="false">5a336fb7e4bdfce9d55dcb67c966cf71fd7223ab</guid>
+    <link>https://r-multiverse.org/status/community/ferry.html</link>
+    <description>Visit https://r-multiverse.org/status/community/ferry.html to learn about the problems.</description>
+  </item>
+</channel>
+</rss>
